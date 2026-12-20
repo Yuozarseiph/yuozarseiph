@@ -7,7 +7,6 @@
 *High-end engineering with restraint, precision, and a rare accent.*
 
 [![XenonQode](https://img.shields.io/badge/XenonQode-xenonqode.ir-06B6D4?style=flat-square&labelColor=0D1117)](https://xenonqode.ir)
-[![Portfolio](https://img.shields.io/badge/Portfolio-yuozarseiph.top-06B6D4?style=flat-square&labelColor=0D1117)](https://yuozarseiph.top)
 [![Telegram](https://img.shields.io/badge/Telegram-@xenonqode-06B6D4?style=flat-square&labelColor=0D1117)](https://t.me/xenonqode)
 [![Instagram](https://img.shields.io/badge/Instagram-@xenonqode-06B6D4?style=flat-square&labelColor=0D1117)](https://instagram.com/xenonqode)
 
@@ -45,10 +44,10 @@ Software engineer based in Yazd, Iran, building fast, privacy-first web applicat
 | [**Foroghara**](https://foroghara.xenonqode.ir) | Interactive WooCommerce story platform with autopilot generator & analytics | WooCommerce · Web |
 | [**Afrooza**](https://afrooza.xenonqode.ir) | Next-gen WooCommerce WordPress theme with SPA-like navigation | WordPress · RTL |
 | [**Shansino**](https://shansino-plugin.ir) | Smart WooCommerce lottery & raffle plugin with Telegram/SMS alerts | WooCommerce · Elementor |
-| [**ToolsManager**](https://toolsmanager.yuozarseiph.top) | 40+ privacy-first offline web utilities (part of the QodeForge suite) | Next.js · TypeScript · WASM |
+| [**ToolsManager**](https://github.com/Yuozarseiph/tools-manager) | 40+ privacy-first offline web utilities (part of the QodeForge suite) | Next.js · TypeScript · WASM |
 | [**STRATUS°**](https://xenonqode.ir/en/products/) | 3D orbital atmospheric console | Three.js · WebGL |
 | [**XTASK**](https://xenonqode.ir/en/products/) | Spatial multi-window WordPress Admin desktop OS | WordPress · UI |
-| [**Emerald Forge**](https://minigame.yuozarseiph.top) | Village building, mining & frontier adventure game | Offline PWA · React |
+| [**Emerald Forge**](https://xenonqode.ir/en/products/) | Village building, mining & frontier adventure game | Offline PWA · React |
 | [**Forge Send**](https://xenonqode.ir/en/products/) | Direct P2P local & browser file sharing (LocalSend compatible) | Offline PWA · P2P |
 | [**Artavan AI**](https://xenonqode.ir/en/products/) | AI workspace for chat, files & projects *(Coming Soon)* | AI · Web App |
 
@@ -70,5 +69,5 @@ Software engineer based in Yazd, Iran, building fast, privacy-first web applicat
 ### Connect
 
 - **Studio:** [xenonqode.ir](https://xenonqode.ir) · `support@xenonqode.ir`
-- **Personal:** [yuozarseiph.top](https://yuozarseiph.top) · `yousefshakerdev@gmail.com`
+- **Direct:** `yousefshakerdev@gmail.com`
 - **Social:** [LinkedIn](https://www.linkedin.com/in/yousef-shaker-ba4420338) · [Telegram](https://t.me/xenonqode) · [Instagram](https://instagram.com/xenonqode)
